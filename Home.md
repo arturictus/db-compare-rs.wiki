@@ -1,6 +1,10 @@
-Welcome to the db-compare-rs wiki!
+## Format and File manipulation
 
-## How to get missing rows for a single table
+### Split into independent files per `job`-`table`
+
+```shell
+csplit tmp/master_to_replica_all_users.diff '/@@ #start#/'
+```
 
 ### Missing and Added rows
 
